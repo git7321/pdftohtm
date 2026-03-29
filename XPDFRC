@@ -1,0 +1,10 @@
+#----- begin Chinese Simplified support package
+cidToUnicode        Adobe-GB1    .\CMap\Adobe-GB1.cidToUnicode
+unicodeMap          ISO-2022-CN  .\CMap\ISO-2022-CN.unicodeMap
+unicodeMap          EUC-CN       .\CMap\EUC-CN.unicodeMap
+unicodeMap          GBK          .\CMap\GBK.unicodeMap
+cMapDir             Adobe-GB1    .\CMap
+toUnicodeDir                     .\CMap
+textEncoding        GBK
+textPageBreaks      no
+#----- end Chinese Simplified support package
